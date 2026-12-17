@@ -83,7 +83,7 @@ async function createTenant(payload: Payload): Promise<number> {
       languages: ['fr'],
       email: 'contact@ecuries-paraguy.example',
       phone: '06 12 34 56 78',
-      address: { street: "12 chemin des Prés", postalCode: '77160', city: 'Poigny', country: 'France' },
+      address: { street: "12 chemin des Prés", postalCode: '77999', city: 'Valclair-les-Prés', country: 'France' },
       theme: { primaryColor: '#4C6E2A', secondaryColor: '#EDC655', font: 'playfair' },
       settings: { showBlog: true, showEvents: true, showPrices: true, showGallery: true },
     },
@@ -98,9 +98,9 @@ async function createTenant(payload: Payload): Promise<number> {
       email: 'contact@ecuries-paraguy.example',
       address: {
         street: "12 chemin des Prés",
-        postalCode: '77160',
-        city: 'Poigny',
-        mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Poigny+77160',
+        postalCode: '77999',
+        city: 'Valclair-les-Prés',
+        mapsUrl: 'https://www.google.com/maps',
       },
       openingHours: [
         { day: 'monday', ...weekday },
@@ -253,7 +253,7 @@ async function ensurePage(payload: Payload, tenantID: number) {
         {
           blockType: 'text',
           content: rich(
-            "Les Écuries de Paraguy, 12 chemin des Prés, 77160 Poigny. Téléphone : 06 12 34 56 78. E-mail : contact@ecuries-paraguy.example.",
+            "Les Écuries de Paraguy, 12 chemin des Prés, 77999 Valclair-les-Prés. Téléphone : 06 12 34 56 78. E-mail : contact@ecuries-paraguy.example.",
             'Page d’exemple créée dans le CMS : modifiez-la ou dupliquez-la depuis le menu Pages.',
           ),
         },

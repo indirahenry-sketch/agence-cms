@@ -27,9 +27,9 @@ const CONTACT = {
   phone: '06 23 45 67 89',
   landline: '04 12 34 56 78',
   email: 'contact@domaine-carmelle.example',
-  city: 'Saint-Jean-de-Védas',
-  postalCode: '34430',
-  mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Saint-Jean-de-V%C3%A9das+34430',
+  city: 'Valcarmel',
+  postalCode: '34999',
+  mapsUrl: 'https://www.google.com/maps',
   facebook: 'https://www.facebook.com/',
 }
 const COLORS = { primaryColor: '#1F3F99', secondaryColor: '#D6B262' }
@@ -55,7 +55,7 @@ const SERVICES: S[] = [
   {
     title: 'Stages Equi’vacances',
     summary: 'Pendant les vacances scolaires, des journées ou des semaines d’équitation pour les enfants et les ados.',
-    points: ['Dès 4 ans', 'À la journée ou à la semaine', 'Inscriptions auprès de Virginie'],
+    points: ['Dès 4 ans', 'À la journée ou à la semaine', 'Inscriptions auprès du club'],
     icon: 'calendar',
     for: ['enfant', 'debutant', 'loisir'],
   },
@@ -69,7 +69,7 @@ const SERVICES: S[] = [
   {
     title: 'Écurie de propriétaires',
     summary: 'Une pension soignée pour votre cheval, sur un domaine de 5 ha et 4 ha de prés.',
-    points: ['Box sur copeaux ou sur paille, tapis antidérapants, sortie quotidienne au paddock', 'Paddock individuel avec abri ou paddock collectif', 'Balades au départ des écuries dans le Bois de Maurin'],
+    points: ['Box sur copeaux ou sur paille, tapis antidérapants, sortie quotidienne au paddock', 'Paddock individuel avec abri ou paddock collectif', 'Balades au départ des écuries dans les bois voisins'],
     icon: 'home',
     for: ['proprio'],
   },
@@ -82,7 +82,7 @@ const SERVICES: S[] = [
   },
   {
     title: 'Écurie relais · Cheval étape',
-    summary: 'De passage dans la région ? Votre cheval passe la nuit chez nous, à 3 minutes de l’A709.',
+    summary: 'De passage dans la région ? Votre cheval passe la nuit chez nous, à 3 minutes de l’autoroute.',
     points: ['En box ou en paddock avec abri', 'Réservation par téléphone'],
     icon: 'barn',
     for: ['proprio'],

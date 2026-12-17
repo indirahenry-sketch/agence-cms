@@ -230,6 +230,8 @@ Voir `infra/scripts/backup.sh` et `infra/scripts/restore.sh` (utilisés sur le s
 
 > **Maquettes de prospection (23 novembre 2026)** : **« Les Écuries de Paraguy »** (`/sites/ecuries-paraguy`) est une copie fictive des Écuries de Poigny (même maquette et mêmes photos, nom, logo et coordonnées inventés). « Domaine Équestre de la Castelle » devient **« Domaine Équestre de la Carmelle »** (`/sites/domaine-equestre-de-la-carmelle`, les anciennes adresses redirigent). E-mails en `.example` (domaine qui n'existe pas). Poigny et Sourdun restent intacts pour l'instant. Voir `src/sites/fictionalize.ts` et `src/sites/ecuries-paraguy/`.
 
+> **Portfolio pour les prospects** : `<adresse du CMS>/portfolio`. Une page avec trois modèles (Nature = Paraguy, Tradition = Montesugui, Club = Carmelle) et un lien vers chaque démonstration. Structures fictives seulement. Les lieux réels (Poigny et Provins chez Paraguy ; Montpellier et Saint-Jean-de-Védas chez Carmelle) sont remplacés par des lieux inventés. Textes dans `src/sites/portfolio/template.ts`, captures dans `src/sites/portfolio/images.ts` (à refaire si une maquette change).
+
 Chaque site est une maquette HTML (dossier `apps/cms/src/sites/<client>/`) dont les repères `{{…}}` sont remplis à chaque visite avec les contenus du client. Adresse : **`<adresse du CMS>/sites/<identifiant court du client>`**.
 
 Pour les Écuries de Poigny, le CMS pilote : nom, logo, téléphone, e-mail, adresse, horaires (et le badge « Ouvert / Fermé »), Instagram, tarifs (un onglet par catégorie, « Prix affiché » pour une fourchette, « Mettre en avant »), photos cochées « Afficher dans la galerie », prochains stages (Événements). Les réglages « Afficher les tarifs / la galerie / les événements » de la fiche client masquent les sections.

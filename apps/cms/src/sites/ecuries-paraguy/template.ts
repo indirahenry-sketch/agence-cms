@@ -6,6 +6,12 @@ import { seedLogo } from './seedImages'
  * coordonnées fictifs à la place des vrais (le reste vient du CMS, comme pour Poigny).
  */
 const PAIRS: [string, string][] = [
+  // Lieux réels (Poigny, Provins) : remplacés par un lieu inventé
+  ["24 route de la Ferme d'Hennepont à Poigny, à 5 minutes de Provins. La gare de Champbenoist–Poigny est aussi toute proche.", '12 chemin des Prés à Valclair-les-Prés, à 5 minutes du centre du village.'],
+  ['>Poigny · 5 min de Provins<', '>Pleine nature · Ambiance familiale<'],
+  ['Centre équestre · Poigny (77) · 5 min de Provins', 'Centre équestre · Écurie familiale · Pleine nature'],
+  ['la campagne provinoise', 'la campagne'],
+  ['du centre et de la gare de Provins', 'du centre du village'],
   ["24 route de la Ferme d'Hennepont", '12 chemin des Prés'],
   ["route de la Ferme d'Hennepont", 'chemin des Prés'],
   ['curies de Poigny', 'curies de Paraguy'],
